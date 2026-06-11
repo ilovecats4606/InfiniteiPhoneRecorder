@@ -10,7 +10,7 @@ We:
 - List files inside a specified directory through AFC/HouseArrest
 - Keep listing until we detect a new .mov file
 - Wait until that file's size stops changing
-- Copy to PC temp folder (`_staging`)
+- Copy to a subdirectory adjacent to the destination (`_staging`)
 - Check the file size matches with that of the iPhone
 - And move the file to final destination and delete the file off the iPhone.
 
